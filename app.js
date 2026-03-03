@@ -1,37 +1,24 @@
-//string
-// number
-// Boolean
-// null
-// symbol
-// bigInt
-// underfined
+// app.js — juda sodda versiya
 
-// Non primitive
-// object -->array,function
-const cars = ['cobalt', 'BMW',"Damas", 'gentra', 'spark' ,'treverse','avtobus',10, true]
-//  array methods
-console.log(cars.length); // uzunlik
-console.log(); //index
+const kartalar = [
+  { title: "Toshkent", desc: "O'zbekiston poytaxti", img: "https://images.unsplash.com/photo-1622473596148-73d27e35e764?w=500" },
+  { title: "Samarqand", desc: "Registon maydoni", img: "https://images.unsplash.com/photo-1585208798174-6cedd78e0198?w=500" },
+  { title: "Chimgan", desc: "Tog'lar va tabiat", img: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500" },
+  { title: "Buxoro", desc: "Qadimiy shahar", img: "https://images.unsplash.com/photo-1580130718646-9f694209b207?w=500" }
+];
 
-//array elementlarini index yordamida o'zgartirish
-cars[0] = "Nexia 3"
-console.log(cars[0]);
+const container = document.querySelector('.grid-container');
 
-//array elementlarini stringga og'irish
-console.log(cars.toString());
-
-
-//array elementlarining qaysi ma'lumot turida ekanini tekshiradi
-console.log(typeof(cars[8]));
-
-
-//array elementlarini tartiblash
-console.log(cars.sort());
-
-//Arrayning oxirigi indexiga ulanish
-console.log(cars[cars.lenth - 1]);
-
-
-
-
-
+kartalar.forEach(karta => {
+  const div = document.createElement('div');
+  div.className = 'card';
+  
+  div.innerHTML = `
+    <img src="${karta.img}" alt="${karta.title}">
+    <h2>${karta.title}</h2>
+    <p>${karta.desc}</p>
+  `;
+  
+  
+  container.appendChild(div);
+});
