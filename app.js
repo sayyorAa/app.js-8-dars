@@ -20,8 +20,10 @@ console.log(cars[0]);
 //array elementlarini stringga og'irish
 console.log(cars.toString());
 
+
 //array elementlarining qaysi ma'lumot turida ekanini tekshiradi
 console.log(typeof(cars[8]));
+
 
 //array elementlarini tartiblash
 console.log(cars.sort());
